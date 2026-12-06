@@ -15,7 +15,7 @@
 
 ## Установка
 
-1. Скачайте установщик из [Releases](https://github.com/RelexUA/EcoToggle/releases).
+1. Скачайте установщик из Releases.
 2. Запустите его и следуйте шагам.
 
 ## Настройки
