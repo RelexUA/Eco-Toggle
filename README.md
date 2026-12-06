@@ -15,7 +15,7 @@ A lightweight Windows tray app that switches your PC between Eco and Performance
 
 ## Installation
 
-1. Download the installer from [Releases](https://github.com/RelexUA/EcoToggle/releases).
+1. Download the installer from Releases
 2. Run it and follow the steps.
 
 ## Settings
